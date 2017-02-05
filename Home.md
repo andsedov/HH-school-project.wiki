@@ -7,8 +7,8 @@ Current status of data collection process:
 4 In progress (Andrew's mac)  
 5 In progress (Irina's laptop)  
 6 In progress (Andy's laptop) 
-7 In progress (Andy's pwc laptop) 
-8 Not started  
+7 In progress (Andy's pwc laptop)   
+8 Not started    
 9 Not started  
 10 Not started  
 11 Not started  
