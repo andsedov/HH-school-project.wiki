@@ -1,6 +1,4 @@
-The decision was made according to which all vacancies should be split into 16 packs.
-
-
+The decision was made according to which all vacancies should be split into 16 packs.  
 Current status of data collection process:
 
 1 Done (Andrew's mac)
