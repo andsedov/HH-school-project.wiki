@@ -3,7 +3,7 @@ Current status of data collection process:
 
 1 Done (Andrew's mac)  
 2 Done (Andrew's mac)  
-3 In progress (Andrew's mac)  
+3 Done (Andrew's mac)  
 4 Done (Andrew's mac)  
 5 In progress (Irina's laptop)  
 6 In progress (Andy's laptop)  
