@@ -11,8 +11,8 @@ Current status of data collection process:
 7 Done (Andrew's mac)  
 8 Done (Andrew's mac)     
 9 Done (Andrew's mac)   
-10 In progress (Andrew's mac)   
-11 Not started  
+10 Done (Andrew's mac)   
+11 In progress (Andrew's mac)    
 12 Not started  
 13 Not started  
 14 Not started  
