@@ -5,7 +5,7 @@ Current status of data collection process:
 2 Done (Andrew's mac)  
 3 Done (Andrew's mac)  
 4 Done (Andrew's mac)  
-5_1 In progress (Irina's laptop)  
+5_1 Done (Irina's laptop)  
 5_2 In progress (Irina's laptop)  
 6 Done (Andrew's mac)  
 7 Done (Andrew's mac)  
